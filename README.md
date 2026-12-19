@@ -8,7 +8,23 @@ ChinaMate helps international students plan their first steps in China, starting
 
 ![华伴首页、任务、探索、我的四个主页面设计](design/chinamate-glass/overview.png)
 
-**当前仓库收录产品文档和静态视觉稿，暂未包含可运行的业务源码或在线 Demo。** 展板包含 15 个业务画面和 7 张补充场景图。下方路径展示预期交互。
+展板包含 15 个业务画面和 7 张补充场景图。下方路径展示设计阶段的预期交互。
+
+## 工程实现与本地体验
+
+团队主分支包含华伴 v1.1 的网页应用、API 服务和任务规则引擎。华为 ICT 参赛版单独保存在[团队参赛分支](https://github.com/ccccongggg/chinamate/tree/ict/2026-huawei-submit)。
+
+[网页应用](apps/web) · [API 服务](apps/api) · [共享模块](packages) · [技术说明](README.engineering.md)
+
+工程代码由技术团队提供，取自 [ccccongggg/chinamate · 4bb76e3](https://github.com/ccccongggg/chinamate/tree/4bb76e3f195338725807304ced0d9423fe6808b3)。此处保留了原有产品文档与设计稿，工程配置中的个人路径和账号信息已改为示例或环境变量。
+
+安装依赖后用演示数据查看来华任务计划、任务详情和助手页面，无需配置数据库。
+
+```sh
+pnpm install
+pnpm demo
+```
+
 
 ## 在本地查看视觉稿
 
